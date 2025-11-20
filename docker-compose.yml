@@ -1,7 +1,7 @@
 
 services:
   product-service:
-    build: ./ProductRestAPIUsingSpringData/
+    build: .
     ports:
       - 80:8080
     depends_on:
@@ -12,6 +12,6 @@ services:
     ports:
       - 3307:3306
     environment:
-      - MYSQL_ROOT_PASSWORD=root
+      - MYSQL_ROOT_PASSWORD=Vasavi9032@
       - MYSQL_DATABASE=upgrad_db
     restart: always
